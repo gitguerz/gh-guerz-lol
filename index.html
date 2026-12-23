@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<!-- Tells the browser this is a modern HTML5 page -->
+<html lang="en">
+<!-- Page language is English, for screen readers and search engines -->
+<head>
+  <!-- Head holds info about the page, not visible content -->
+  <meta charset="utf-8">
+  <!-- Lets the page show any character -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Makes the page fit phone screens instead of zooming out -->
+  <meta name="robots" content="noindex, nofollow">
+  <!-- Keeps this concept out of Google so it never competes with the real restaurant -->
+  <title>G&amp;H Deli — Website Concept by Guerz</title>
+  <!-- Text shown on the browser tab -->
+  <meta name="description" content="A homepage concept for G&amp;H Deli, a soul food spot on 1st Street in Newburgh, NY, designed by Guerz.">
+  <!-- Short summary for link previews -->
+  <meta name="theme-color" content="#1B1410">
+  <!-- Tints the phone browser bar to match the header -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Opens the connection to Google Fonts early so fonts load faster -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Same, for the server that sends the font files -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@400;600;700&display=swap">
+  <!-- Loads two fonts: Abril Fatface for headings, Inter for body text -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Loads all the site's styles from one shared file -->
+</head>
+<body>
+  <!-- Body holds everything people see -->
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Hidden link that appears on keyboard focus so keyboard users can jump past the nav -->
+
+  <p class="concept-banner">Concept homepage by <a href="https://guerz.lol">Guerz</a>. Not G&amp;H Deli's official site.</p>
+  <!-- Honest label so nobody mistakes this for the real site -->
+
+  <header class="site-header">
+    <!-- Top bar with the name and navigation -->
+    <div class="header-inner wrap">
+      <!-- Keeps the header content in the centered column -->
+      <a class="logo" href="#top">G&amp;H Deli<span>Soul Food</span></a>
+      <!-- The restaurant's name, which links back to the top -->
+      <nav aria-label="Main">
+        <!-- Main navigation, labeled for screen readers -->
+        <a class="nav-link" href="#menu">Menu</a>
+        <!-- Jumps to the menu -->
+        <a class="nav-link" href="#reviews">Reviews</a>
+        <!-- Jumps to the reviews -->
+        <a class="nav-link" href="#visit">Visit</a>
+        <!-- Jumps to the address and hours -->
+        <a class="btn btn-primary" href="tel:+18454206175">Call 845-420-6175</a>
+        <!-- Tapping on a phone starts a call -->
+      </nav>
+    </div>
+  </header>
+  <div class="flag-stripe" aria-hidden="true"></div>
+  <!-- Collard green and cornbread gold strip under the header -->
+
+  <main id="main">
+    <!-- Main content; the skip link lands here -->
+
+    <section id="top" class="hero">
+      <!-- First screen: full-width photo with the headline on top -->
+      <img class="hero-img" src="images/hero.jpg" alt="A foil takeout tray of creamy chicken rasta pasta with peppers, next to cups of baked mac and cheese and collard greens" width="1600" height="900">
+      <!-- Hero photo; width and height stop the page jumping while it loads -->
+      <div class="hero-shade"></div>
+      <!-- Dark gradient over the photo so the white text stays readable -->
+      <div class="hero-text wrap">
+        <!-- The words that sit on top of the photo -->
+        <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 4.6 from 121 Google reviews</p>
+        <!-- Star rating badge -->
+        <h1>Soul food, fast, on 1st Street.</h1>
+        <!-- The one main headline of the page -->
+        <p class="lead">Bourbon chicken rasta pasta, oxtails, fried fish and all the sides. Call ahead and it's ready in about ten minutes, with big portions at fair prices.</p>
+        <!-- Intro paragraph -->
+        <div class="btn-row">
+          <!-- Row of two buttons -->
+          <a class="btn btn-primary btn-lg" href="tel:+18454206175">Call your order in</a>
+          <!-- Main action: start a phone call -->
+          <a class="btn btn-ghost btn-lg" href="https://www.google.com/maps/dir/?api=1&amp;destination=119+1st+St+Newburgh+NY+12550">Get directions</a>
+          <!-- Second option: open directions -->
+        </div>
+      </div>
+    </section>
+
+    <ul class="facts wrap" aria-label="Quick facts">
+      <!-- Four quick-fact cards, pulled up over the hero's bottom edge -->
+      <li class="fact"><span class="fact-label">Open</span><span class="fact-value">Mon – Sat</span></li>
+      <!-- Days open -->
+      <li class="fact"><span class="fact-label">Hours</span><span class="fact-value">Noon – 7 PM</span></li>
+      <!-- Opening hours -->
+      <li class="fact"><span class="fact-label">Quick</span><span class="fact-value">Ready in about 10 min</span></li>
+      <!-- Speed -->
+      <li class="fact"><span class="fact-label">Where</span><span class="fact-value">1st &amp; Liberty</span></li>
+      <!-- Location -->
+    </ul>
+
+    <section class="services wrap" aria-labelledby="why-title">
+      <!-- Why people pick G&amp;H, as four cards -->
+      <p class="eyebrow">Why G&amp;H</p>
+      <!-- Small label above the heading -->
+      <h2 id="why-title">Comfort food, done right.</h2>
+      <!-- Section heading -->
+      <div class="card-grid">
+        <!-- Grid of cards that stack on phones -->
+        <article class="service-card">
+          <!-- One card -->
+          <h3>The rasta pasta</h3>
+          <!-- Card heading -->
+          <p>Creamy chicken rasta pasta that locals call the best in Newburgh.</p>
+          <!-- Card text -->
+        </article>
+        <article class="service-card">
+          <!-- One card -->
+          <h3>All the sides</h3>
+          <!-- Card heading -->
+          <p>Baked mac and cheese, collard greens, candied yams, rice and peas and cornbread.</p>
+          <!-- Card text -->
+        </article>
+        <article class="service-card">
+          <!-- One card -->
+          <h3>Fast and friendly</h3>
+          <!-- Card heading -->
+          <p>Call it in and it's ready in about ten minutes. First time? They'll help you pick.</p>
+          <!-- Card text -->
+        </article>
+        <article class="service-card">
+          <!-- One card -->
+          <h3>Big portions</h3>
+          <!-- Card heading -->
+          <p>Generous plates at fair prices, from a clean, welcoming spot.</p>
+          <!-- Card text -->
+        </article>
+      </div>
+    </section>
+
+    <section id="menu" class="prices" aria-labelledby="menu-title">
+      <!-- Dark band with the menu highlights -->
+      <div class="prices-inner wrap">
+        <!-- Two columns: menu and a photo -->
+        <div class="prices-text">
+          <!-- Left column -->
+          <p class="eyebrow eyebrow-light">Menu</p>
+          <!-- Small label -->
+          <h2 id="menu-title">What people order.</h2>
+          <!-- Section heading -->
+          <ul class="price-list">
+            <!-- The list of favorites -->
+            <li><span class="name">Chicken rasta pasta</span><span class="svc-desc">The one everybody talks about.</span></li>
+            <!-- Rasta pasta -->
+            <li><span class="name">Oxtails</span><span class="svc-desc">With rice and peas and a side of cornbread.</span></li>
+            <!-- Oxtails -->
+            <li><span class="name">Jerk chicken</span><span class="svc-desc">Paired with candied yams and mac and cheese.</span></li>
+            <!-- Jerk chicken -->
+            <li><span class="name">Fried fish and shrimp</span><span class="svc-desc">Crispy and seasoned just right.</span></li>
+            <!-- Fish -->
+            <li><span class="name">Sides</span><span class="svc-desc">Mac and cheese, collards, yams, cabbage, rice and peas.</span></li>
+            <!-- Sides -->
+            <li><span class="name">Carrot cake</span><span class="svc-desc">Save room.</span></li>
+            <!-- Dessert -->
+          </ul>
+          <p class="price-note">Call ahead for today's menu, or order delivery on Uber Eats.</p>
+          <!-- Note about prices -->
+        </div>
+        <img class="cut-img" src="images/plate.jpg" alt="A plate of braised oxtails in rich gravy with rice and peas, collard greens and a square of cornbread" width="1200" height="1500" loading="lazy">
+        <!-- Oxtail plate photo -->
+      </div>
+    </section>
+
+    <section class="inside wrap" aria-labelledby="inside-title">
+      <!-- Counter photo with the three-step process -->
+      <img class="inside-img" src="images/room.jpg" alt="A clean soul food counter with steam trays of mac and cheese, collard greens, yams and fried chicken" width="1200" height="1600" loading="lazy">
+      <!-- Tall counter photo -->
+      <div class="inside-text">
+        <!-- Right column -->
+        <p class="eyebrow">Call ahead</p>
+        <!-- Small label -->
+        <h2 id="inside-title">Lunch in ten minutes.</h2>
+        <!-- Section heading -->
+        <ol class="steps">
+          <!-- Numbered list of steps -->
+          <li><strong>Call it in.</strong> 845-420-6175. Ask what's on today.</li>
+          <!-- Step one -->
+          <li><strong>Pick your plate.</strong> A main and your sides. Not sure? They'll help.</li>
+          <!-- Step two -->
+          <li><strong>Swing by.</strong> 119 1st St, at the corner of Liberty. Ready in about ten.</li>
+          <!-- Step three -->
+        </ol>
+        <a class="btn btn-primary btn-lg" href="tel:+18454206175">Call 845-420-6175</a>
+        <!-- Button at the end of the steps -->
+      </div>
+    </section>
+
+    <section id="reviews" class="reviews" aria-labelledby="reviews-title">
+      <!-- Real customer quotes from Google -->
+      <div class="wrap">
+        <!-- Centered column -->
+        <p class="eyebrow">Reviews</p>
+        <!-- Small label -->
+        <h2 id="reviews-title">4.6 stars from 121 regulars.</h2>
+        <!-- Section heading -->
+        <div class="card-grid">
+          <!-- Grid of review cards -->
+          <figure class="review">
+            <!-- One review -->
+            <blockquote>"The fried fish and shrimp were crispy and seasoned just right."</blockquote>
+            <!-- The quote -->
+            <figcaption>Google review</figcaption>
+            <!-- Where the quote came from -->
+          </figure>
+          <figure class="review">
+            <!-- One review -->
+            <blockquote>"Great portion size for the price too."</blockquote>
+            <!-- The quote -->
+            <figcaption>Google review</figcaption>
+            <!-- Where the quote came from -->
+          </figure>
+          <figure class="review">
+            <!-- One review -->
+            <blockquote>"This place is also super clean and the service was on point!"</blockquote>
+            <!-- The quote -->
+            <figcaption>Google review</figcaption>
+            <!-- Where the quote came from -->
+          </figure>
+        </div>
+        <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=G%26H+119+1st+St+Newburgh+NY">Read all reviews on Google</a>
+        <!-- Link to the full list of reviews -->
+      </div>
+    </section>
+
+    <section id="visit" class="visit" aria-labelledby="visit-title">
+      <!-- Dark band with address, phone and hours -->
+      <div class="visit-inner wrap">
+        <!-- Two columns -->
+        <div class="visit-text">
+          <!-- Left column -->
+          <p class="eyebrow eyebrow-light">Visit</p>
+          <!-- Small label -->
+          <h2 id="visit-title">Come hungry.</h2>
+          <!-- Section heading -->
+          <address>119 1st St<br>Newburgh, NY 12550</address>
+          <!-- Street address -->
+          <p><a class="phone" href="tel:+18454206175">845-420-6175</a></p>
+          <!-- Phone number that starts a call -->
+          <p class="price-note">Hours can change, so call ahead to confirm before you head over.</p>
+          <!-- Honest note, since their posted hours sometimes shift -->
+          <div class="btn-row">
+            <!-- Buttons -->
+            <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=119+1st+St+Newburgh+NY+12550">Get directions</a>
+            <!-- Opens directions in Maps -->
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=G%26H+119+1st+St+Newburgh+NY">See on Google</a>
+            <!-- Their Google listing -->
+          </div>
+        </div>
+        <dl class="hours-table">
+          <!-- Hours as a list of day and time pairs -->
+          <div class="hours-row"><dt>Monday</dt><dd>Noon – 7 PM</dd></div>
+          <!-- Monday -->
+          <div class="hours-row"><dt>Tuesday</dt><dd>Noon – 7 PM</dd></div>
+          <!-- Tuesday -->
+          <div class="hours-row"><dt>Wednesday</dt><dd>Noon – 7 PM</dd></div>
+          <!-- Wednesday -->
+          <div class="hours-row"><dt>Thursday</dt><dd>Noon – 7 PM</dd></div>
+          <!-- Thursday -->
+          <div class="hours-row"><dt>Friday</dt><dd>Noon – 7 PM</dd></div>
+          <!-- Friday -->
+          <div class="hours-row"><dt>Saturday</dt><dd>Noon – 7 PM</dd></div>
+          <!-- Saturday -->
+          <div class="hours-row closed"><dt>Sunday</dt><dd>Closed</dd></div>
+          <!-- Sunday -->
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <!-- Small print at the bottom -->
+    <p>© 2026 G&amp;H Deli · Newburgh, NY</p>
+    <!-- Business name line -->
+    <p>Concept by <a href="https://guerz.lol">Guerz</a> · Photos are illustrations</p>
+    <!-- Credit, plus an honest note that the photos aren't the restaurant's own -->
+  </footer>
+</body>
+</html>
