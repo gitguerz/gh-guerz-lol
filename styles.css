@@ -161,3 +161,50 @@ h3 { font-family: var(--body); font-weight: 700; letter-spacing: 0; } /* card he
 /* ===== G&H heading weight ===== */
 h1, h2 { font-weight: 400; letter-spacing: 0; } /* Abril Fatface has one weight, so headings keep its regular */
 .logo { font-weight: 400; } /* name in the header in the same weight */
+
+/* ===== G&H's own look: the letterboard over the takeout counter ===== */
+.gh { --green: #0B6E3A; --green-deep: #08462A; --gold: #F4B740; --felt: #1F1F1E; --sage: #EEF2EA; --letter: 'Antonio', 'Abril Fatface', sans-serif; background: var(--sage); } /* deep green, sunny gold, black felt and a pale sage page */
+.gh .site-header, .gh .visit { background-color: var(--green-deep); } /* header and visit band go deep green */
+.gh .flag-stripe { height: 8px; background: linear-gradient(90deg, var(--green) 0 50%, var(--gold) 50% 100%); } /* green and gold under the header */
+.gh .hero h1 { font-size: clamp(3rem, 7vw, 5.6rem); line-height: 1.02; letter-spacing: 0; } /* the soul-food lettering stays big */
+.gh h2 { color: var(--green-deep); letter-spacing: 0; } /* green headings on the sage */
+.gh .visit h2 { color: #fff; } /* white on the green band */
+.gh .eyebrow { text-transform: none; letter-spacing: 0; font-size: 1rem; color: var(--green); } /* plain small label */
+.gh .eyebrow-light { color: var(--gold); } /* gold on dark */
+.gh .fact-label { text-transform: none; letter-spacing: 0; font-size: 0.9rem; color: var(--green); } /* plain labels on the fact cards */
+
+/* The menu is a felt letterboard: black ribbed felt with white press-in letters */
+.gh .prices { background-color: var(--felt); background-image: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.045) 0 2px, transparent 2px 9px); } /* thin grooves the letters slot into */
+.gh .prices-text { padding: 36px; border: 12px solid #6B4A2E; border-radius: 4px; box-shadow: inset 0 0 0 2px #2B2B2A; } /* wood frame around the board */
+.gh .prices h2 { font-family: var(--letter); font-weight: 700; color: #fff; text-transform: uppercase; letter-spacing: 0.08em; font-size: clamp(2rem, 4vw, 2.8rem); } /* board heading in plastic letters */
+.gh .price-list li { border-bottom: 0; padding: 10px 0; } /* rows sit on the grooves, no rules */
+.gh .price-list .name { font-family: var(--letter); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; font-size: 1.5rem; color: #fff; } /* dish names in letterboard capitals */
+.gh .svc-desc { font-family: var(--letter); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.95rem; color: var(--gold); } /* descriptions in smaller gold letters */
+.gh .price-note { color: #C9C9C4; } /* note under the board */
+.gh .cut-img { border-radius: 4px; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5); } /* plate photo beside the board */
+
+/* Quiet cards, gold buttons */
+.gh .service-card, .gh .fact, .gh .steps li, .gh .review { border: 0; background: #FBFCF9; box-shadow: none; border-radius: 6px; } /* plain panels */
+.gh .service-card:hover { transform: none; } /* no hover lift */
+.gh .service-card { border-left: 6px solid var(--gold); } /* gold edge on each card */
+.gh .btn-primary { background: var(--green); box-shadow: none; } /* green button, white text passes contrast */
+.gh .btn-primary:hover { background: var(--green-deep); } /* darker on hover */
+.gh .site-header .btn-primary { background: var(--gold); color: var(--felt); } /* gold call button on the green header */
+.gh .steps li::before { background: var(--green); } /* green number disc */
+.gh .review::before { color: #C98A0E; } /* darker gold stars that show on white */
+.gh .link-row { display: flex; flex-wrap: wrap; column-gap: 28px; margin-top: 28px; } /* review links side by side */
+.gh .link-row .text-link { margin-top: 0; } /* the row holds the space above */
+.gh .hours-table { background: rgba(0, 0, 0, 0.2); } /* hours card a shade darker */
+.gh .logo span { color: var(--gold); } /* gold line under the name */
+
+/* ===== Phone action bar ===== */
+.action-bar { display: none; } /* hidden on bigger screens */
+@media (max-width: 640px) {
+  .gh .action-bar { display: grid; grid-template-columns: 1.5fr 1fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 15; } /* two buttons along the bottom */
+  .gh .action-bar a { padding: 16px 8px; text-align: center; font-weight: 700; text-decoration: none; color: #fff; background: var(--green-deep); } /* green Directions button */
+  .gh .action-bar .action-main { background: var(--gold); color: var(--felt); } /* gold Call button */
+  .gh { padding-bottom: 56px; } /* room so the bar never covers the footer */
+  .gh .hero .btn-row { display: none; } /* the bottom bar already has both buttons */
+  .gh .prices-text { padding: 22px 18px; border-width: 8px; } /* slimmer frame on phones */
+  .gh .price-list .name { font-size: 1.25rem; } /* dish names fit narrow boards */
+}

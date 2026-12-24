@@ -20,12 +20,29 @@
   <!-- Opens the connection to Google Fonts early so fonts load faster -->
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <!-- Same, for the server that sends the font files -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Abril+Fatface&family=Inter:wght@400;600;700&display=swap">
   <!-- Loads two fonts: Abril Fatface for headings, Inter for body text -->
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
   <!-- Loads all the site's styles from one shared file -->
+  <!-- The block below is business info written for Google, not for people: it helps the restaurant show up in Maps and search once this is its real site. Every value comes from its Google listing. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "G&H Deli",
+    "servesCuisine": ["Jamaican", "Soul food"],
+    "telephone": "+1-845-420-6175",
+    "address": { "@type": "PostalAddress", "streetAddress": "119 1st St", "addressLocality": "Newburgh", "addressRegion": "NY", "postalCode": "12550", "addressCountry": "US" },
+    "geo": { "@type": "GeoCoordinates", "latitude": 41.5020208, "longitude": -74.010444 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "12:00", "closes": "19:00" }
+    ],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": 4.6, "reviewCount": 121 }
+  }
+  </script>
+  <!-- End of the business info for Google -->
 </head>
-<body>
+<body class="gh">
   <!-- Body holds everything people see -->
 
   <a class="skip-link" href="#main">Skip to content</a>
@@ -223,8 +240,13 @@
             <!-- Where the quote came from -->
           </figure>
         </div>
-        <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=G%26H+119+1st+St+Newburgh+NY">Read all reviews on Google</a>
-        <!-- Link to the full list of reviews -->
+        <div class="link-row">
+          <!-- Two review links side by side -->
+          <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=G%26H+119+1st+St+Newburgh+NY">Read all reviews on Google</a>
+          <!-- Link to the full list of reviews -->
+          <a class="text-link" href="https://search.google.com/local/writereview?placeid=ChIJ-S62dycz3YkRNbeF3jk1ImU">Leave a review</a>
+          <!-- Opens Google's write-a-review box for the restaurant -->
+        </div>
       </div>
     </section>
 
@@ -239,6 +261,8 @@
           <h2 id="visit-title">Come hungry.</h2>
           <!-- Section heading -->
           <address>119 1st St<br>Newburgh, NY 12550</address>
+          <!-- Street address -->
+          <p>Easy to reach from New Windsor, Balmville and Beacon.</p>
           <!-- Street address -->
           <p><a class="phone" href="tel:+18454206175">845-420-6175</a></p>
           <!-- Phone number that starts a call -->
@@ -272,6 +296,14 @@
       </div>
     </section>
   </main>
+
+  <nav class="action-bar" aria-label="Quick actions">
+    <!-- Bar pinned to the bottom of phone screens -->
+    <a class="action-main" href="tel:+18454206175">Call your order in</a>
+    <!-- Starts a phone call -->
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=119+1st+St+Newburgh+NY+12550">Directions</a>
+    <!-- Opens directions in Maps -->
+  </nav>
 
   <footer class="site-footer wrap">
     <!-- Small print at the bottom -->
